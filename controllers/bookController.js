@@ -231,10 +231,14 @@ exports.paymentController = async (req, res) => {
       mode: "payment",
 
       // payment success
-      success_url: "http://localhost:5173/payment-success",
+      // success_url: "http://localhost:5173/payment-success",
+
+      success_url: "https://bookstore-frontend-dun.vercel.app/payment-success",
       
       // payment error
-      cancel_url: "http://localhost:5173/payment-error",
+      // cancel_url: "http://localhost:5173/payment-error",
+
+      cancel_url: "https://bookstore-frontend-dun.vercel.app/payment-error",
     });
 
     console.log(session);
